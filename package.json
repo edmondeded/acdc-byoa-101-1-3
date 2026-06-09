@@ -1,0 +1,10 @@
+{
+  "name": "acdc-byoa-101-1-3",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ACDC 101 Day 1 BYOA legacy database audit challenge",
+  "scripts": {
+    "test": "node scripts/check-submission.js"
+  },
+  "license": "UNLICENSED"
+}
